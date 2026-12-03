@@ -42,7 +42,7 @@
       ]
     ],
     
-    "cloud_shadow_contribution": 0.4,
+    "cloud_shadow_contribution": 0.3,
     "cloud_shadow_pcf_width": 0,
     "cloud_shadow_quantization_steps": 7200,
     "cloud_shadows": false,
@@ -99,7 +99,7 @@
       ]
   ],
   
-  "cloud_shadow_contribution": 0.4,
+  "cloud_shadow_contribution": 0.3,
   "cloud_shadow_pcf_width": 0,
   "cloud_shadow_quantization_steps": 1,
   "cloud_shadows": false,
@@ -164,7 +164,7 @@
           }
       ]
   ],
-  "cloud_shadow_contribution": 0.4,
+  "cloud_shadow_contribution": 0.3,
   "cloud_shadow_pcf_width": 0,
   "cloud_shadow_quantization_steps": 7200,
   "cloud_shadows": true,

@@ -3,40 +3,35 @@
  "format_version": 3,
  "header": {
   "description": "pack.description",
-  "name": "Raiden Visuals 2.4.5 VIP+",
+  "name": "Raiden Visuals 2.5.2 VIP+(Beta 1)",
   "uuid": "9d602dae-2822-4bb9-914c-288611694fa7",
-  "version": "2.4.5",
+  "version": "2.5.2",
   "pack_optimization_version":"0.1.0",
-  "min_engine_version": "1.26.40"
+  "min_engine_version": "1.26.60"
  },
  "modules": [
   {
    "description": "Mimpi basah user android jadi kenyataan wak bisa pake raiden visuals di copot pasang lewat Resources Packs di versi official",
    "type": "resources",
    "uuid": "6163d3cd-bc61-416d-913f-c273fab57ab0",
-   "version": "2.4.5"
+   "version": "2.5.2"
   }
  ],
  "subpacks": [
-    {
+  {
    "folder_name": "Release MorePerformance",
    "memory_performance_tier":0,
-   "name": "More Performance For Official Release(v26.52+)"
+   "name": "More Performance(v26.60+)"
   },
-  {
-   "folder_name": "Beta Preview MorePerformance",
+{
+   "folder_name": "FOGGY PRESET",
    "memory_performance_tier":0,
-   "name": "More Performance For Beta/Preview(v26.60.29+)"
-  },
-  {
-   "folder_name": "New Block Lights and configuration",
-   "memory_performance_tier":0,
-   "name": "Beta/Preview(v26.60.29+)"
+   "name": "Foggy Preset DISABLED(v26.60+)"
   },
   {
    "folder_name": "Release Fix",
    "memory_performance_tier":1,
-   "name": "Official Release(v26.52+)"
+   "name": "Standard Preset(v26.60+)"
   }
  ],
  "settings": [
@@ -54,21 +49,21 @@
     },
     {
 		"type": "toggle",
-		"text": "Tampilkan Opsi Raiden Visuals Di Pengaturan",
+		"text": "Tampilkan Opsi Raiden Visuals Di Pengaturan(Gak Ngaruh)",
 		"name": "raidenvisual:option_shortcut",
 		"default": true
 	},
     {
 			"type": "dropdown",
-			"text": "Tampilkan Awan Didalam Pantulan",
+			"text": "Tampilkan Awan Didalam Pantulan(skem)",
 			"name": "raidenvisual:cloudssr",
 			"options": [
 				{
-					"text": "Tampilkan",
+					"text": "Tampilkan aja",
 					"name": "unhide"
 				},
 				{
-					"text": "Sembunyikan",
+					"text": "Sembunyikan aja sih",
 					"name": "hide"
 				},
 				{
@@ -80,7 +75,7 @@
 		},
         {
 			"type": "slider",
-			"text": "Resolusi Screen Space Reflection",
+			"text": "Resolusi Screen Space Reflection(Gimmick)",
 			"name": "raidenvisual:screen_space_reflection_resolution",
 			"step": 1,
 			"min": 50,

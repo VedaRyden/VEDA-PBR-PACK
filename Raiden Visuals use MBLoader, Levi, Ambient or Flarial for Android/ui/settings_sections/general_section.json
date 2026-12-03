@@ -318,6 +318,22 @@
         }
       },
       {
+        "fancy_clouds_toggle@settings_common.option_toggle": {
+          "$option_label": "options.fancyskies",
+          "$option_binding_name": "#fancy_skies",
+          "$option_enabled_binding_name": "#fancy_skies_enabled",
+          "$toggle_name": "fancy_skies"
+        }
+      },
+      {
+        "smooth_lighting_toggle@settings_common.option_toggle": {
+          "$option_label": "options.smooth_lighting",
+          "$option_binding_name": "#smooth_lighting",
+          "$option_enabled_binding_name": "#smooth_lighting_enabled",
+          "$toggle_name": "smooth_lighting"
+        }
+      },
+      {
         "enable_dithering_mobs_toggle@settings_common.option_toggle": {
           "$option_label": "options.enableDitheringMobs",
           "$option_binding_name": "#enable_dithering_mobs",
@@ -555,22 +571,6 @@
               "binding_name": "$option_label"
             }
           ]
-        }
-      },
-      {
-        "fancy_clouds_toggle@settings_common.option_toggle": {
-          "$option_label": "options.fancyskies",
-          "$option_binding_name": "#fancy_skies",
-          "$option_enabled_binding_name": "#fancy_skies_enabled",
-          "$toggle_name": "fancy_skies"
-        }
-      },
-      {
-        "smooth_lighting_toggle@settings_common.option_toggle": {
-          "$option_label": "options.smooth_lighting",
-          "$option_binding_name": "#smooth_lighting",
-          "$option_enabled_binding_name": "#smooth_lighting_enabled",
-          "$toggle_name": "smooth_lighting"
         }
       }
     ]
